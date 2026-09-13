@@ -44,8 +44,7 @@
     //   1. A consent banner exists. Analytics cookies are non-essential, so ePrivacy requires
     //      opt-in from EU and UK visitors *before* the cookie is set — this function should
     //      not run until that consent is given.
-    //   2. The Cookie Policy and the studio Privacy Policy name the vendor. Both already
-    //      name Google Analytics and Amplitude, so adding either needs no policy change.
+    //   2. The privacy policy names each vendor and describes its use of data.
     //   3. Nothing here is added to the apps. This file is for websites. Putting analytics
     //      inside UpTo changes its App Store privacy answers and its privacy manifest.
     // ---------------------------------------------------------------------

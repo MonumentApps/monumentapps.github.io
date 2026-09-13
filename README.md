@@ -29,7 +29,6 @@ index.html                   Home page and app listings
 upto/index.html              UpTo product page
 privacy/index.html           Privacy Policy
 privacy/upto/index.html      UpTo Privacy Policy
-privacy/studiotrackr/index.html  StudioTrackr Privacy Policy
 terms/index.html             Terms of Service
 guidelines/index.html        Community Guidelines
 cookies/index.html           Cookie Policy
