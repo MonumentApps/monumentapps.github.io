@@ -765,6 +765,9 @@ a.app-link:hover { color: var(--green-dark); }
   .product-hero-inner.with-shot { grid-template-columns: 1fr; }
 }
 
+/* Grid children default to min-width: auto; let them shrink so wide content can't widen the page. */
+.product-hero-inner.with-shot > * { min-width: 0; }
+
 .hero-promise {
   margin: 1.1rem 0 0;
   color: var(--sky-light);
