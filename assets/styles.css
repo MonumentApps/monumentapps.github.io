@@ -873,3 +873,190 @@ a.app-link:hover { color: var(--green-dark); }
   width: 100%;
   height: 100%;
 }
+
+/* Home page: a third app card. Three across on wide screens; on two-column widths an odd
+   last card spans the row instead of leaving a hole. */
+
+.icon-scrollcycle { background: linear-gradient(135deg, #2bd67b, #1e78e5); }
+
+@media (min-width: 61rem) {
+  .app-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (min-width: 761px) and (max-width: 60.99rem) {
+  .app-grid > .app-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
+
+/* ScrollCycle product page. Brand palette "Breakaway": green #2BD67B to blue #1E78E5,
+   mint #34D9A0 on dark, deep teal #0B7D63 for accents on white. */
+
+.scrollcycle {
+  --sc-green: #2bd67b;
+  --sc-blue: #1e78e5;
+  --sc-mint: #34d9a0;
+  --sc-teal: #0b7d63;
+  --sc-night: #0a0f12;
+}
+
+.scrollcycle .product-hero {
+  background:
+    radial-gradient(38rem 26rem at 88% 8%, rgba(30,120,229,.32), transparent 62%),
+    radial-gradient(32rem 24rem at 2% 96%, rgba(43,214,123,.24), transparent 62%),
+    var(--sc-night);
+}
+
+.scrollcycle .product-mark .eyebrow,
+.scrollcycle .hero-promise,
+.scrollcycle .product-hero .lede em { color: var(--sc-mint); }
+
+.scrollcycle .section .eyebrow,
+.scrollcycle .section-alt-inner .eyebrow,
+.scrollcycle .pillar .num { color: var(--sc-teal); }
+
+.scrollcycle .fact-list li::before { background: var(--sc-green); }
+.scrollcycle .fact-list a { color: var(--sc-teal); }
+
+.app-icon-img {
+  display: block;
+  width: 3.25rem;
+  height: 3.25rem;
+  flex: none;
+  border-radius: .8rem;
+  box-shadow: 0 0 0 1px rgba(255,255,255,.12);
+}
+
+.sc-tagline {
+  margin: 0 0 1rem;
+  font-family: "Poppins", "Inter", system-ui, sans-serif;
+  font-size: clamp(1.25rem, 2.4vw, 1.6rem);
+  font-weight: 600;
+  letter-spacing: -.02em;
+  line-height: 1.2;
+}
+
+.sc-tagline span {
+  background: linear-gradient(100deg, var(--sc-green), #3aa8f0 80%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Not a link and not a button: there is no App Store listing yet. */
+.store-badge.is-soon {
+  cursor: default;
+  opacity: .72;
+  border-style: dashed;
+}
+
+.store-badge.is-soon:hover { transform: none; border-color: rgba(255,255,255,.28); }
+
+.screen-shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 17rem;
+  margin-inline: auto;
+  border-radius: 1.6rem;
+  box-shadow: 0 2rem 4rem rgba(0,0,0,.45);
+}
+
+.pillar-grid.four { grid-template-columns: repeat(4, 1fr); }
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+
+.feature {
+  padding: 1.6rem;
+  border: 1px solid var(--line);
+  border-radius: 1.2rem;
+  background: var(--white);
+}
+
+.feature h3 {
+  margin: 0 0 .5rem;
+  font-size: 1.08rem;
+  letter-spacing: -.01em;
+}
+
+.feature p {
+  margin: 0;
+  color: var(--muted);
+  font-size: .93rem;
+}
+
+.shot-strip {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(11rem, 15rem);
+  gap: 1.25rem;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  padding: .25rem 0 1rem;
+  margin: 0;
+  list-style: none;
+}
+
+.shot-strip li { scroll-snap-align: start; }
+
+.shot-strip img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 1.2rem;
+  border: 1px solid var(--line);
+}
+
+.sc-promise {
+  background:
+    radial-gradient(36rem 24rem at 92% 0%, rgba(30,120,229,.28), transparent 60%),
+    radial-gradient(30rem 22rem at 0% 100%, rgba(43,214,123,.2), transparent 60%),
+    var(--sc-night);
+  color: var(--white);
+}
+
+.sc-promise .section-heading .lede { color: #c7d3d6; }
+.scrollcycle .sc-promise .eyebrow { color: var(--sc-mint); }
+
+.promise-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.promise-grid li {
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255,255,255,.18);
+  color: #c7d3d6;
+  font-size: .93rem;
+}
+
+.promise-grid strong {
+  display: block;
+  margin-bottom: .35rem;
+  color: var(--white);
+  font-family: "Poppins", "Inter", system-ui, sans-serif;
+  font-size: 1.08rem;
+  font-weight: 600;
+}
+
+.faq h3 { margin-top: 2.25rem; }
+
+@media (max-width: 900px) {
+  .pillar-grid.four,
+  .promise-grid { grid-template-columns: 1fr 1fr; }
+  .feature-grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 760px) {
+  .pillar-grid.four,
+  .promise-grid,
+  .feature-grid { grid-template-columns: 1fr; }
+  .screen-shot img { max-width: 15rem; }
+}
