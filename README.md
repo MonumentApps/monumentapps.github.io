@@ -29,13 +29,18 @@ index.html                   Home page and app listings
 upto/index.html              UpTo product page
 privacy/index.html           Privacy Policy
 privacy/upto/index.html      UpTo Privacy Policy
+privacy/scrollcycle/index.html  ScrollCycle Privacy Policy
+scrollcycle/index.html       ScrollCycle product page
+scrollcycle/support/index.html  ScrollCycle Support (App Store Support URL)
 terms/index.html             Terms of Service
+terms/scrollcycle/index.html ScrollCycle Terms of Service
 guidelines/index.html        Community Guidelines
 cookies/index.html           Cookie Policy
 assets/styles.css            Shared site styles
 assets/analytics.js          Analytics loader (skips legal pages)
 assets/monument-apps-logo.png
 assets/favicon.png
+assets/scrollcycle/         ScrollCycle icon and screenshots
 ```
 
 ### Product pages
