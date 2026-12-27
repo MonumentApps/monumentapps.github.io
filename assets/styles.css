@@ -1,11 +1,11 @@
 /* Monument Apps. Neutral palette, one typeface; the app screenshots supply the colour. */
 
 :root {
-  color-scheme: light;
+  color-scheme: light dark;
   --bg: #ffffff;
   --alt: #f5f5f6;
-  --night: #0a0a0c;
   --ink: #0b0b0d;
+  --text: #3f4248;
   --muted: #5c5f66;
   --line: #dfe0e3;
   --btn-bg: var(--ink);
@@ -15,20 +15,20 @@
   --shadow: 0 40px 80px -24px rgba(11,11,13,.38), 0 12px 28px -12px rgba(11,11,13,.25);
 }
 
-/* Dark sections: set the tokens, and everything inside follows. */
-.night {
-  --bg: var(--night);
-  --ink: #f4f4f5;
-  --muted: #a1a3aa;
-  --line: #2a2b30;
-  --btn-bg: #f4f4f5;
-  --btn-ink: #0a0a0c;
-  --btn-hover: #d6d7db;
-  --ring: #4a4c53;
-  --shadow: 0 40px 90px -20px rgba(0,0,0,.9);
-  overflow: hidden;
-  background: var(--bg);
-  color: var(--ink);
+/* Follows the visitor's system setting. Only the tokens change. */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0a0a0c;
+    --alt: #141417;
+    --ink: #f4f4f5;
+    --text: #c9cbd0;
+    --muted: #a1a3aa;
+    --line: #2a2b30;
+    --btn-ink: #0a0a0c;
+    --btn-hover: #d6d7db;
+    --ring: #4a4c53;
+    --shadow: 0 40px 90px -20px rgba(0,0,0,.9);
+  }
 }
 
 .alt { overflow: hidden; background: var(--alt); }
@@ -267,7 +267,7 @@ h1, h2, h3, p { margin: 0; }
 .columns p,
 .steps p { color: var(--muted); }
 
-.ruled { border-block: 1px solid var(--line); padding-block: 4.5rem; }
+.ruled { border-bottom: 1px solid var(--line); padding-block: 4.5rem; }
 
 .contact-inner {
   display: flex;
@@ -309,7 +309,7 @@ h1, h2, h3, p { margin: 0; }
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr);
   gap: .25rem 1.75rem;
   padding-block: 1.1rem;
-  border-top: 1px solid #d3d4d8;
+  border-top: 1px solid var(--line);
 }
 
 .specs dt { font-weight: 600; }
@@ -357,7 +357,7 @@ h1, h2, h3, p { margin: 0; }
 .legal p { margin: 0 0 1rem; }
 
 .legal p,
-.legal li { color: #3f4248; overflow-wrap: break-word; }
+.legal li { color: var(--text); overflow-wrap: break-word; }
 
 .legal li { margin-bottom: .4rem; }
 
