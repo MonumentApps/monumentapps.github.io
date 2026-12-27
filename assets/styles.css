@@ -384,6 +384,11 @@ h1, h2, h3, p { margin: 0; }
   .links a { flex-basis: 100%; }
 }
 
+@media (max-width: 380px) {
+  .container { width: min(100% - 2rem, 75rem); }
+  .header-inner { flex-wrap: wrap; gap: 0 1rem; padding-block: .4rem; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   * { transition: none !important; }
