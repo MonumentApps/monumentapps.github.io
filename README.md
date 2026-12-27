@@ -38,9 +38,11 @@ guidelines/index.html        Community Guidelines
 cookies/index.html           Cookie Policy
 assets/styles.css            Shared site styles
 assets/analytics.js          Analytics loader (skips legal pages)
-assets/monument-apps-logo.png
-assets/favicon.png
-assets/scrollcycle/         ScrollCycle icon and screenshots
+assets/monument-apps-logo.png  Illustrated logo (not currently used on the site)
+assets/favicon.svg           Favicon (favicon.png is the fallback)
+assets/scrollcycle/          ScrollCycle icon and screenshots
+assets/studiotrackr/         StudioTrackr screenshots
+assets/upto/                 UpTo screenshots
 ```
 
 ### Product pages
@@ -54,7 +56,9 @@ consent screen at the same time.
 
 ## Add or update an app
 
-App cards live in the `.app-grid` section of `index.html`. Copy an existing `<article class="app-card">` block and update its category, name, description, status, and destination. Apps that are not available should remain unlinked and clearly marked `Coming Soon`.
+Each app has its own `<section>` inside `#apps` in `index.html`. Copy an existing one and update its name, tagline, description, links, and screenshot. Apps that are not available should use the `.soon` label in place of the App Store button.
+
+Screenshots are plain captures of the app, with no captions or stickers. The `.phone` and `.window` classes add the frame; set `--w` to size a phone. After changing `assets/styles.css`, bump the `?v=` number on its link in every page so visitors don't get the cached copy.
 
 ## Legal content
 

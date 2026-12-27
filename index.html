@@ -5,86 +5,78 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Monument Apps is an independent software studio designing focused, honest apps for web and mobile.">
   <title>Monument Apps — Independent software studio</title>
-  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="icon" href="assets/favicon.png" type="image/png" sizes="64x64">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600&family=Inter:wght@400;500;550;600;650&display=optional" rel="stylesheet">
-  <link rel="stylesheet" href="assets/styles.css?v=20261227">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css?v=20261228">
   <!-- Marketing pages only. The loader refuses to run on /privacy, /terms, /guidelines, and
        /cookies, so those pages stay tracker-free even if this tag spreads by accident. -->
   <script src="assets/analytics.js" defer></script>
 </head>
 <body>
   <header class="site-header"><div class="container header-inner">
-    <a class="brand" href="./" aria-label="Monument Apps home"><img src="assets/monument-apps-logo.png" alt="" onerror="this.hidden=true"><span class="wordmark"><strong>Monument</strong><small>Apps</small></span></a>
-    <nav aria-label="Primary navigation"><a href="#apps">Apps</a><a href="#contact">Contact</a></nav>
+    <a class="brand" href="./" aria-label="Monument Apps home"><svg viewBox="0 0 9 24" aria-hidden="true"><path d="M4.5 0 7 4l2 20H0L2 4Z" fill="currentColor"/></svg>Monument Apps</a>
+    <nav aria-label="Primary navigation"><a href="#apps">Apps</a><a href="#studio">Studio</a><a href="#contact">Contact</a></nav>
   </div></header>
   <main>
-    <section class="hero">
-      <img class="hero-photo" src="assets/hero-photo.jpg" alt="">
-      <div class="hero-scrim" aria-hidden="true"></div>
-      <div class="container hero-inner">
-        <div class="hero-copy">
-          <p class="eyebrow">Independent software studio</p>
-          <h1>Small studio.<br>Sharp <em>apps.</em></h1>
-          <p class="lede">Monument Apps designs focused tools for web and mobile — built around a real problem, not a growth metric. No dark patterns, no bloat, no algorithm deciding what you see.</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#apps">Explore our apps</a>
-            <a class="btn btn-ghost" href="#contact">Say hello</a>
-          </div>
-        </div>
+    <section class="hero"><div class="container">
+      <h1 class="display"><span>Small studio.</span> <span>Sharp apps.</span></h1>
+      <div class="lineup">
+        <div class="window"><img src="assets/studiotrackr/dashboard.webp" width="1720" height="1172" alt="The StudioTrackr dashboard, tracking a six-song EP through recording"></div>
+        <div class="phone"><span><img src="assets/scrollcycle/app-unlocked.jpg" width="660" height="1434" alt="ScrollCycle, with 45 minutes of screen time left after a ride"></span></div>
+        <div class="phone"><span><img src="assets/upto/app-feed.jpg" width="660" height="1434" alt="The UpTo feed, with a photo from a friend"></span></div>
       </div>
-    </section>
-
-    <section class="pillars"><div class="container pillar-grid">
-      <div class="pillar"><span class="num">01</span><h3>Built with intent</h3><p>Every product starts from a problem we've actually felt, not a metric we're chasing.</p></div>
-      <div class="pillar"><span class="num">02</span><h3>Privacy by default</h3><p>We collect what's needed to run the product. Nothing gets sold, and nothing gets tracked for fun.</p></div>
-      <div class="pillar"><span class="num">03</span><h3>Made to last</h3><p>Small, deliberate releases over feature sprawl — software that's still useful a year from now.</p></div>
     </div></section>
 
-    <section class="section container" id="apps">
-      <div class="section-heading">
-        <p class="eyebrow">Our apps</p>
-        <h2>Three apps, in the open.</h2>
-        <p class="lede">Everything we're building right now.</p>
-      </div>
-      <div class="app-grid">
-        <article class="app-card">
-          <div>
-            <div class="icon icon-upto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 12h8M8 16h5M7 4h10a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H9l-4 4V6a2 2 0 0 1 2-2Z"/></svg></div>
-            <p class="app-kicker">Social · Web &amp; mobile</p>
-            <h3>UpTo</h3>
-            <p class="desc">See what your friends are UpTo. No ads, no algorithms, no influencers.</p>
-          </div>
-          <div class="app-meta"><span class="status">Coming soon</span><a class="app-link" href="upto/">About UpTo <span aria-hidden="true">→</span></a></div>
-        </article>
-        <article class="app-card">
-          <div>
-            <div class="icon icon-studiotrackr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="7" height="7" rx="1.5"/><rect x="14" y="4" width="7" height="16" rx="1.5"/><rect x="3" y="14" width="7" height="6" rx="1.5"/></svg></div>
-            <p class="app-kicker">Music Productivity · Web &amp; mobile</p>
-            <h3>StudioTrackr</h3>
-            <p class="desc">Manage recording studio projects without whiteboards, spreadsheets, or busywork.</p>
-          </div>
-          <div class="app-meta"><a class="status" href="https://apps.apple.com/us/app/studiotrackr-mixes-notes/id6806593832" aria-label="Get StudioTrackr on the App Store">App Store <span aria-hidden="true">→</span></a><a class="app-link" href="https://studiotrackr.com">studiotrackr.com <span aria-hidden="true">→</span></a></div>
-        </article>
-        <article class="app-card">
-          <div>
-            <div class="icon icon-scrollcycle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="5.5" cy="17" r="3.5"/><circle cx="18.5" cy="17" r="3.5"/><path d="M5.5 17 9 9h6l3.5 8M9 9l3 8h-1M15 9l-1.5-3H16"/></svg></div>
-            <p class="app-kicker">Health &amp; Fitness · iPhone</p>
-            <h3>ScrollCycle</h3>
-            <p class="desc">More saddle time. Less screen time. Your distracting apps stay locked until you ride.</p>
-          </div>
-          <div class="app-meta"><a class="status" href="https://apps.apple.com/app/scrollcycle/id6847234255" aria-label="Get ScrollCycle on the App Store">App Store <span aria-hidden="true">→</span></a><a class="app-link" href="scrollcycle/">About ScrollCycle <span aria-hidden="true">→</span></a></div>
-        </article>
-      </div>
-    </section>
+    <div id="apps">
+      <section class="night section"><div class="container split">
+        <div>
+          <h2 class="title">ScrollCycle</h2>
+          <p class="subtitle">More saddle time. Less screen time.</p>
+          <p class="lede">Your distracting apps stay locked until you ride. Rides are picked up from Apple Health, so there&rsquo;s nothing to log.</p>
+          <div class="actions"><a class="btn" href="https://apps.apple.com/app/scrollcycle/id6847234255">Get it on the App Store</a><a href="scrollcycle/">About ScrollCycle</a></div>
+          <p class="note">iPhone, iOS 17 or later</p>
+        </div>
+        <div class="devices pair">
+          <div class="phone"><span><img src="assets/scrollcycle/app-shield.jpg" width="660" height="1434" alt="A blocked app showing: No ride yet today. Ride 30 min to unlock 60 min." loading="lazy"></span></div>
+          <div class="phone"><span><img src="assets/scrollcycle/app-unlocked.jpg" width="660" height="1434" alt="ScrollCycle unlocked after a 46-minute ride" loading="lazy"></span></div>
+        </div>
+      </div></section>
 
-    <section class="section contact" id="contact"><div class="container contact-inner">
-      <div><p class="eyebrow">Contact</p><h2>Say hello.</h2><p class="lede">Questions, feedback, or press — we read everything ourselves.</p></div>
-      <div class="contact-right">
-        <a class="email" href="mailto:hello@monumentapps.com">hello@monumentapps.com <span aria-hidden="true">→</span></a>
-        <p class="contact-note">We usually reply within a couple of days.</p>
-      </div>
+      <section class="alt section"><div class="container split media-first">
+        <div class="window"><img src="assets/studiotrackr/song.webp" width="1700" height="1208" loading="lazy" alt="A StudioTrackr song page with the latest mix and a punch list of notes"></div>
+        <div>
+          <h2 class="title">StudioTrackr</h2>
+          <p class="subtitle">Every song, every take, one board.</p>
+          <p class="lede">Manage recording studio projects without whiteboards, spreadsheets, or busywork.</p>
+          <div class="actions"><a class="btn" href="https://apps.apple.com/us/app/studiotrackr-mixes-notes/id6806593832">Get it on the App Store</a><a href="https://studiotrackr.com">studiotrackr.com</a></div>
+          <p class="note">Web and mobile</p>
+        </div>
+      </div></section>
+
+      <section class="section"><div class="container split">
+        <div>
+          <h2 class="title">UpTo</h2>
+          <p class="subtitle">See what your friends are UpTo.</p>
+          <p class="lede">One post a day, in the order it happened. No ads, no algorithms, no influencers.</p>
+          <div class="actions"><span class="soon">Coming soon</span><a href="upto/">About UpTo</a></div>
+          <p class="note">iOS first, Android after</p>
+        </div>
+        <div class="devices"><div class="phone"><span><img src="assets/upto/app-feed.jpg" width="660" height="1434" alt="The UpTo feed, with a photo from a friend" loading="lazy"></span></div></div>
+      </div></section>
+    </div>
+
+    <section id="studio"><div class="container"><div class="columns ruled">
+      <div><h3>Built with intent</h3><p>Every product starts from a problem we&rsquo;ve actually felt, not a metric we&rsquo;re chasing.</p></div>
+      <div><h3>Privacy by default</h3><p>We collect what&rsquo;s needed to run the product. Nothing gets sold, and nothing gets tracked for fun.</p></div>
+      <div><h3>Made to last</h3><p>Small, deliberate releases over feature sprawl. Software that&rsquo;s still useful a year from now.</p></div>
+    </div></div></section>
+
+    <section class="section" id="contact"><div class="container contact-inner">
+      <div><h2 class="title">Get in touch</h2><p class="lede">Questions, feedback, or press. We read everything ourselves and usually reply within a couple of days.</p></div>
+      <a class="btn" href="mailto:hello@monumentapps.com">hello@monumentapps.com</a>
     </div></section>
   </main>
   <footer class="site-footer"><div class="container footer-inner"><span>© 2026 Monument Apps LLC</span><nav aria-label="Legal navigation"><a href="privacy/">Privacy</a><a href="terms/">Terms</a><a href="guidelines/">Community Guidelines</a></nav></div></footer>
