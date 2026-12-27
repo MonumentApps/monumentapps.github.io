@@ -429,6 +429,14 @@ a.app-link {
 
 a.app-link:hover { color: var(--green-dark); }
 
+a.status {
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background .15s ease;
+}
+
+a.status:hover { background: #dfebd2; }
+
 /* Contact */
 
 .contact {
@@ -807,6 +815,7 @@ a.app-link:hover { color: var(--green-dark); }
   border-radius: .85rem;
   font: inherit;
   text-align: left;
+  text-decoration: none;
   cursor: pointer;
   transition: transform .15s ease, border-color .15s ease;
 }
@@ -943,15 +952,6 @@ a.app-link:hover { color: var(--green-dark); }
   background-clip: text;
   color: transparent;
 }
-
-/* Not a link and not a button: there is no App Store listing yet. */
-.store-badge.is-soon {
-  cursor: default;
-  opacity: .72;
-  border-style: dashed;
-}
-
-.store-badge.is-soon:hover { transform: none; border-color: rgba(255,255,255,.28); }
 
 .screen-shot img {
   display: block;
